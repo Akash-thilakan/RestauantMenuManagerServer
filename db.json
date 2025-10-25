@@ -1,0 +1,49 @@
+{
+  "all-menu": [
+    {
+      "id": "f07b",
+      "menu": {
+        "dish": "BIRIYANI",
+        "category": "NON-VEG",
+        "availability": "AVAILABLE",
+        "imageUrl": "https://t4.ftcdn.net/jpg/05/17/96/89/360_F_517968988_hFHjQT6Flfksjx8n0KxfvMtP2tqlmGKk.jpg"
+      }
+    },
+    {
+      "id": "2f27",
+      "menu": {
+        "dish": "PIZZA",
+        "category": "NON-VEG",
+        "availability": "AVAILABLE",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Pizza-3007395.jpg/1200px-Pizza-3007395.jpg"
+      }
+    },
+    {
+      "id": "ad66",
+      "menu": {
+        "dish": "BURGER",
+        "category": "NON-VEG",
+        "availability": "AVAILABLE",
+        "imageUrl": "https://blog.swiggy.com/wp-content/uploads/2025/01/Image-9_-meat-burger-1024x538.png"
+      }
+    },
+    {
+      "id": "d26e",
+      "menu": {
+        "dish": "PAZTA",
+        "category": "VEG",
+        "availability": "AVALABLE",
+        "imageUrl": "https://www.yummytummyaarthi.com/wp-content/uploads/2022/11/red-sauce-pasta-1.jpg"
+      }
+    },
+    {
+      "id": "f252",
+      "menu": {
+        "dish": "NOODLES",
+        "category": "VEG",
+        "availability": "AVAILABLE",
+        "imageUrl": "https://www.kitchensanctuary.com/wp-content/uploads/2024/03/Stir-Fried-Noodles-with-Beansprouts-square-FS.jpg"
+      }
+    }
+  ]
+}
